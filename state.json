@@ -129,7 +129,7 @@
    "part": "MK244J/A",
    "msrp": 364800,
    "best": 355000,
-   "shop": "買取コレクターズ",
+   "shop": "買取BASE",
    "amazon": false
   },
   {
@@ -137,14 +137,14 @@
    "part": "MK254J/A",
    "msrp": 364800,
    "best": 357000,
-   "shop": "買取コレクターズ",
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 512GB スターホワイト",
    "part": "MK264J/A",
    "msrp": 399800,
-   "best": 393000,
+   "best": 394000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -152,7 +152,7 @@
    "name": "Duo 512GB ナイトスカイ",
    "part": "MK274J/A",
    "msrp": 399800,
-   "best": 395000,
+   "best": 396000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -160,7 +160,7 @@
    "name": "Duo 1TB スターホワイト",
    "part": "MK284J/A",
    "msrp": 469800,
-   "best": 467000,
+   "best": 468000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -168,7 +168,7 @@
    "name": "Duo 1TB ナイトスカイ",
    "part": "MK294J/A",
    "msrp": 469800,
-   "best": 467000,
+   "best": 468000,
    "shop": "買取BASE",
    "amazon": false
   },
