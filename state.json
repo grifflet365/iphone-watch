@@ -137,63 +137,63 @@
    "part": "MK244J/A",
    "msrp": 364800,
    "best": 352000,
-   "shop": "PANDA買取",
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 256GB ナイトスカイ",
    "part": "MK254J/A",
    "msrp": 364800,
-   "best": 353000,
-   "shop": "買取ギルド",
+   "best": 354000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 512GB スターホワイト",
    "part": "MK264J/A",
    "msrp": 399800,
-   "best": 395800,
-   "shop": "買取コレクターズ",
+   "best": 392000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 512GB ナイトスカイ",
    "part": "MK274J/A",
    "msrp": 399800,
-   "best": 393000,
-   "shop": "買取ギルド",
+   "best": 394000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 1TB スターホワイト",
    "part": "MK284J/A",
    "msrp": 469800,
-   "best": 460500,
-   "shop": "買取ソムリエ",
+   "best": 464000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 1TB ナイトスカイ",
    "part": "MK294J/A",
    "msrp": 469800,
-   "best": 460500,
-   "shop": "買取ソムリエ",
+   "best": 464000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 2TB スターホワイト",
    "part": "MK2A4J/A",
    "msrp": 574800,
-   "best": 550000,
-   "shop": "買取スター",
+   "best": 544000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 2TB ナイトスカイ",
    "part": "MK2C4J/A",
    "msrp": 574800,
-   "best": 550000,
-   "shop": "買取スター",
+   "best": 544000,
+   "shop": "買取BASE",
    "amazon": false
   }
  ],
