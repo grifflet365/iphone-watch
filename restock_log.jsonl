@@ -2416,3 +2416,6 @@
 {"event": "gone", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "丸の内", "seconds": 17342, "at": "2026-12-19 14:54:09"}
 {"event": "appear", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "表参道", "at": "2026-12-20 00:59:56"}
 {"event": "gone", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "銀座", "seconds": 822770, "at": "2026-12-20 00:59:56"}
+{"event": "appear", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "銀座", "at": "2026-12-20 07:34:09"}
+{"event": "gone", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "表参道", "seconds": 23653, "at": "2026-12-20 07:34:09"}
+{"event": "appear", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "銀座", "at": "2026-12-20 07:34:10"}
