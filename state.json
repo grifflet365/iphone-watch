@@ -86,7 +86,7 @@
    "銀座"
   ],
   "MK294J/A": [
-   "銀座"
+   "川崎"
   ],
   "MK2A4J/A": [
    "銀座"
@@ -138,15 +138,15 @@
    "name": "Duo 256GB スターホワイト",
    "part": "MK244J/A",
    "msrp": 364800,
-   "best": 351000,
-   "shop": "買取ソムリエ",
+   "best": 356000,
+   "shop": "買取BASE",
    "amazon": false
   },
   {
    "name": "Duo 256GB ナイトスカイ",
    "part": "MK254J/A",
    "msrp": 364800,
-   "best": 353000,
+   "best": 356000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -154,7 +154,7 @@
    "name": "Duo 512GB スターホワイト",
    "part": "MK264J/A",
    "msrp": 399800,
-   "best": 388000,
+   "best": 392000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -162,7 +162,7 @@
    "name": "Duo 512GB ナイトスカイ",
    "part": "MK274J/A",
    "msrp": 399800,
-   "best": 390000,
+   "best": 394000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -170,7 +170,7 @@
    "name": "Duo 1TB スターホワイト",
    "part": "MK284J/A",
    "msrp": 469800,
-   "best": 462000,
+   "best": 465000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -178,7 +178,7 @@
    "name": "Duo 1TB ナイトスカイ",
    "part": "MK294J/A",
    "msrp": 469800,
-   "best": 462000,
+   "best": 465000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -186,7 +186,7 @@
    "name": "Duo 2TB スターホワイト",
    "part": "MK2A4J/A",
    "msrp": 574800,
-   "best": 542000,
+   "best": 546000,
    "shop": "買取BASE",
    "amazon": false
   },
@@ -194,7 +194,7 @@
    "name": "Duo 2TB ナイトスカイ",
    "part": "MK2C4J/A",
    "msrp": 574800,
-   "best": 542000,
+   "best": 546000,
    "shop": "買取BASE",
    "amazon": false
   }
@@ -213,6 +213,6 @@
   "MK254J/A|銀座": 1796873226.3589694,
   "MK2A4J/A|銀座": 1796873226.3589694,
   "MK284J/A|銀座": 1797728370.0402803,
-  "MK294J/A|銀座": 1797894928.4152749
+  "MK294J/A|川崎": 1797923811.1106899
  }
 }
