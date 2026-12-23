@@ -2429,3 +2429,10 @@
 {"event": "appear", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "渋谷", "at": "2026-12-23 00:12:31"}
 {"event": "gone", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "銀座", "seconds": 223982, "at": "2026-12-23 00:12:31"}
 {"event": "gone", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "川崎", "seconds": 28541, "at": "2026-12-23 00:12:33"}
+{"event": "appear", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "新宿", "at": "2026-12-23 07:01:00"}
+{"event": "appear", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "渋谷", "at": "2026-12-23 07:29:19"}
+{"event": "gone", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "新宿", "seconds": 1730, "at": "2026-12-23 07:29:50"}
+{"event": "appear", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "銀座", "at": "2026-12-23 07:35:37"}
+{"event": "gone", "part": "MK284J/A", "model": "Duo 1TB スターホワイト", "store": "渋谷", "seconds": 26585, "at": "2026-12-23 07:35:37"}
+{"event": "appear", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "銀座", "at": "2026-12-23 07:35:37"}
+{"event": "gone", "part": "MK294J/A", "model": "Duo 1TB ナイトスカイ", "store": "渋谷", "seconds": 378, "at": "2026-12-23 07:35:37"}
